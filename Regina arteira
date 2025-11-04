@@ -1,0 +1,6 @@
+Tipo de Atributo,Nome do Atributo,Descrição e Componentes (se aplicável)
+Atributo Simples,Matrícula,Número único de identificação do aluno. Não pode ser dividido. (Chave Primária)
+Atributo Simples,Email,Endereço de e-mail principal do aluno.
+Atributo Composto,Nome Completo,O nome completo do aluno. Subdividido em: Primeiro_Nome e Sobrenome.
+Atributo Composto,Endereço,"O endereço residencial do aluno. Subdividido em: Rua, Número, Bairro e CEP."
+Atributo Multivalorado,Telefones,"O aluno pode ter mais de um telefone (celular, residencial, comercial)."
